@@ -1,1 +1,1 @@
-* Ejercicios Clase 1b para repasar (ya habrán dado bucles y condicionales)
+* Ejercicios Clase 1b para repasar (ya habrán dado bucles y condicionales), 3, 4, 5, 7, y 8 sin recursividad
